@@ -1,0 +1,72 @@
+@import 'https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700;800&display=swap';
+@import 'tailwindcss';
+
+:root {
+  --synapse-primary: oklch(65% 0.14 293.5deg);
+  --synapse-primary-hover: oklch(62% 0.13 294deg);
+  --synapse-primary-active: oklch(58% 0.12 294.5deg);
+  --synapse-background: oklch(18% 0.015 263.7deg);
+  --synapse-background-alt: oklch(15% 0.01 258.4deg);
+  --synapse-surface: oklch(22% 0.02 262.3deg);
+  --synapse-surface-hover: oklch(28% 0.03 263.7deg);
+  --synapse-surface-active: oklch(32% 0.04 264.1deg);
+  --synapse-border: oklch(28% 0.02 264.1deg);
+  --synapse-border-hover: oklch(35% 0.03 257.3deg);
+  --synapse-border-focus: var(--synapse-primary);
+  --synapse-text: oklch(98% 0.005 265deg);
+  --synapse-text-primary: oklch(98% 0.005 265deg);
+  --synapse-text-secondary: oklch(75% 0.02 264.6deg);
+  --synapse-text-muted: oklch(50% 0.02 257.4deg);
+  --synapse-text-inverse: oklch(15% 0.01 265.8deg);
+  --synapse-font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --synapse-font-sans: 'Inter', system-ui, sans-serif;
+  --synapse-shadow-sm: 0 1px 2px oklch(0% 0 0deg / 40%);
+  --synapse-shadow-md: 0 4px 6px -1px oklch(0% 0 0deg / 50%);
+  --synapse-border-radius: 4px;
+}
+
+html {
+  font-family: var(--synapse-font-sans);
+  background-color: var(--synapse-border-focus); /* Test */
+  background-color: var(--synapse-border-focus); /* Test */
+  background-color: var(--synapse-background);
+  color: var(--synapse-text-primary);
+}
+
+.pretty-card-container {
+  perspective: 1000px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.pretty-card {
+  width: 100%;
+  background: oklch(100% 0 0deg / 5%);
+  border-radius: 24px;
+  backdround-filter: blur(20px);
+  border: 1px solid oklch(100% 0 0deg / 10%);
+  transform-style: preserve-3d;
+  transition: transform 0.1s ease-out;
+  box-shadow: 0 10px 30px oklch(0% 0 0deg / 20%);
+  position: relative;
+}
+
+@theme {
+  --color-synapse-primary: var(--synapse-primary);
+  --color-synapse-primary-hover: var(--synapse-primary-hover);
+  --color-synapse-primary-active: var(--synapse-primary-active);
+  --color-synapse-background: var(--synapse-bdackground);
+  --color-synapse-surface: var(--synapse-surface);
+  --color-synapse-surface-hover: var(--synapse-surface-hover);
+  --color-synapse-surface-active: var(--synapse-surface-active);
+  --color-synapse-text-primary: var(--synapse-text-primary);
+  --color-synapse-text-secondary: var(--synapse-text-secondary);
+  --color-synapse-text-inverse: var(--synapse-text-inverse);
+  --color-synapse-border: var(--synapse-border);
+  --color-synapse-border-hover: var(--synapse-border-hover);
+  --font-mono: var(--synapse-font-mono);
+  --font-sans: var(--synapse-font-sans);
+  --radius-synapse: var(--synapse-border-radius);
+}

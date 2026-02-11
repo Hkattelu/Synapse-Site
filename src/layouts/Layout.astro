@@ -1,23 +1,59 @@
+---
+import "../styles/global.css";
+---
 <!doctype html>
 <html lang="en">
-	<head>
-		<meta charset="UTF-8" />
-		<meta name="viewport" content="width=device-width" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro Basics</title>
-	</head>
-	<body>
-		<slot />
-	</body>
+        <head>
+                <meta charset="UTF-8" />
+                <meta name="viewport" content="width=device-width" />
+                <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+                <link rel="icon" href="/favicon.ico" />
+                <link rel="mask-icon" href="/branding/logo.svg" color="#7C3AED" />
+                <meta
+                  name="theme-color"
+                  media="(prefers-color-scheme: light)"
+                  content="#ffffff"
+                />
+                <meta
+                  name="theme-color"
+                  media="(prefers-color-scheme: dark)"
+                  content="#0B1020"
+                />
+                <meta name="color-scheme" content="light dark" />
+                <meta name="generator" content={Astro.generator} />
+                <title>Synapse Studio</title>
+                <meta
+                  name="description"
+                  content="Create engaging lessons, tutorials, and course videos. Synapse Studio includes AI-assisted drafting, accessibility tools, gamified learning elements, teacher-first workflows, and student productivity features — all while keeping your voice front and center."
+                />
+
+                <!-- Open Graph / Facebook -->
+                <meta property="og:type" content="website" />
+                <meta property="og:url" content="https://synapse-studio.com/" />
+                <meta property="og:title" content="Synapse Studio" />
+                <meta property="og:description" content="Create engaging lessons, tutorials, and course videos. Synapse Studio includes AI-assisted drafting, accessibility tools, gamified learning elements, teacher-first workflows, and student productivity features." />
+                <meta property="og:image" content="https://synapse-studio.com/seo/og-image.png" />
+
+                <!-- Twitter -->
+                <meta property="twitter:card" content="summary_large_image" />
+                <meta property="twitter:url" content="https://synapse-studio.com/" />
+                <meta property="twitter:title" content="Synapse Studio" />
+                <meta property="twitter:description" content="Create engaging lessons, tutorials, and course videos. Synapse Studio includes AI-assisted drafting, accessibility tools, gamified learning elements, teacher-first workflows, and student productivity features." />
+                <meta property="twitter:image" content="https://synapse-studio.com/seo/og-image.png" />
+
+                <link rel="preconnect" href="https://fonts.googleapis.com" />
+                <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        </head>
+        <body>
+                <slot />
+        </body>
 </html>
 
 <style>
-	html,
-	body {
-		margin: 0;
-		width: 100%;
-		height: 100%;
-	}
+        html,
+        body {
+                margin: 0;
+                width: 100%;
+                height: 100%;
+        }
 </style>

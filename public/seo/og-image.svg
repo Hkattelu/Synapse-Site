@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1020"/>
+      <stop offset="100%" stop-color="#121a32"/>
+    </linearGradient>
+    <style>
+      /* Define the main color */
+      .synapse-purple {
+        stroke: #6b39f3;
+        fill: #6b39f3;
+      }
+      
+      /* Style for the bold outer rim of the play button */
+      .outer-rim-path {
+        fill: none;
+        stroke-width: 8px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      
+      /* Style for the thinner internal network lines */
+      .inner-net-path {
+        fill: none;
+        stroke-width: 2.5px;
+        stroke-linecap: round;
+      }
+      
+      /* Style for the node circles (filled, no stroke) */
+      .node-circle {
+        stroke: none;
+      }
+    </style>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <g transform="translate(80,80)">
+  <g transform="translate(0,0) scale(0.8)">
+    <path class="inner-net-path synapse-purple" d="
+      M 50 45 L 85 70
+      M 50 45 L 75 100
+      M 50 155 L 85 130
+      M 50 155 L 75 100
+      M 75 100 L 115 85
+      M 75 100 L 115 115
+      M 85 70 L 115 85
+      M 85 130 L 115 115
+      M 115 85 L 145 100
+      M 115 115 L 145 100
+      M 115 85 L 115 115
+    "/>
+    <path class="outer-rim-path synapse-purple" d="M 50 45 L 160 100 L 50 155 Z"/>
+    
+    <g class="node-circle synapse-purple">
+        <circle cx="50" cy="45" r="6" />
+        <circle cx="160" cy="100" r="6" />
+        <circle cx="50" cy="155" r="6" />
+        
+        <circle cx="85" cy="70" r="4.5" />
+        <circle cx="85" cy="130" r="4.5" />
+        <circle cx="75" cy="100" r="4.5" />
+        <circle cx="115" cy="85" r="4.5" />
+        <circle cx="115" cy="115" r="4.5" />
+        <circle cx="145" cy="100" r="4.5" />
+    </g>
+  </g>
+    <g transform="translate(220,0)" fill="#E5E7EB">
+      <text x="0" y="64" font-family="Inter, system-ui, sans-serif" font-weight="800" font-size="56">Synapse Studio</text>
+      <text x="0" y="120" font-family="Inter, system-ui, sans-serif" font-weight="500" font-size="28" fill="#94A3B8">Simple video editor with a clean timeline</text>
+    </g>
+  </g>
+  <g transform="translate(80,260)" fill="#E5E7EB" font-family="Inter, system-ui, sans-serif">
+    <text x="0" y="0" font-size="30" font-weight="700">Make simple videos in minutes.</text>
+  </g>
+</svg>
+
